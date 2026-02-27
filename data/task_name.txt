@@ -1,0 +1,17 @@
+bioactivity	bioactivity	train_num	test_num
+AMP	Antimicrobial peptides	45731	5082
+APP	Antiparasitic Peptides	510	92
+AVP	Antiviral peptides	951	105
+AAP	Anti-angiogenic peptides	214	56
+AIP	Anti-inflammatory peptides	3355	839
+AOX	Anxiodant peptide	2924	730
+QSP	Quorum sensing peptides	400	40
+APM	Anticancer_peptide_main	1378	344
+TTA	Tumor_T_cell_antigens	788	197
+BBB	Blood_brain_barrier_penetrating_peptides	652	198
+CPP	Cell_penetrating_peptide	740	184
+TOX	Toxicity	4380	1096
+SBP	Surface-binding peptides	160	48
+KCR	Lysine crotonylation	13950	5978
+KGY	Lysine Glycation	7146	400
+STL	Phosphorylation	8616	2158
