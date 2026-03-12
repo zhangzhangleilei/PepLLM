@@ -33,5 +33,26 @@ https://github.com/zhangzhangleilei/PepLLM/tree/main/data/task
 ## 3. Pre-training
 ### 3.1 Environment
 PepLLM's pre-training was completed on Huawei Ascend 910B.The specific environment is as follows:
+- **Environment Installation**:
+  The complete Conda environment configuration file (optimized for Ascend 910B) is available at: https://github.com/zhangzhangleilei/PepLLM/blob/main/environment_ascend.yml  
+  To set up the environment, run the following commands:
+  ```bash
+  # Clone the repository
+  git clone https://github.com/zhangzhangleilei/PepLLM.git
+  cd PepLLM
+  
+  # Create and activate the Conda environment
+  conda env create -f environment_ascend.yml
+  conda activate PepLLM
+
+  # Verify the environment (check Ascend compatibility)
+  python -c "
+  import mindspore as ms
+  from mindspore import context
+  context.set_context(device_target='Ascend', device_id=0)
+  x = ms.Tensor([1, 2, 3], ms.float32)
+  print(f'MindSpore version: {ms.__version__}')
+  print(f'Ascend device initialized: {context.get_context(\"device_target\") == \"Ascend\"}')
+  "
 
 
