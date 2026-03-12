@@ -6,4 +6,26 @@ PepLLM is a peptide-specific language model pre-trained on 13B-scale peptide seq
 
 ## 2. Dataset
 ### 2.1 Downstream Task Statistics
-The training and independent test set sizes for 16 peptide downstream tasks are summarized in the table below:  
+The training and independent test set sizes for 16 peptide downstream tasks are summarized in the table below:
+| Task (Abbr.) | Task Name (Full) | Train Num | Test Num |
+|--------------|------------------|-----------|----------|
+| AMP          | Antimicrobial peptides | 45731 | 5082 |
+| APP          | Antiparasitic Peptides | 510 | 92 |
+| AVP          | Antiviral peptides | 951 | 105 |
+| AAP          | Anti-angiogenic peptides | 214 | 56 |
+| AIP          | Anti-inflammatory peptides | 3355 | 839 |
+| AOX          | Anxiodant peptide | 2924 | 730 |
+| QSP          | Quorum sensing peptides | 400 | 40 |
+| APM          | Anticancer_peptide_main | 1378 | 344 |
+| TTA          | Tumor_T_cell_antigens | 788 | 197 |
+| BBB          | Blood_brain_barrier_penetrating_peptides | 652 | 198 |
+| CPP          | Cell_penetrating_peptide | 740 | 184 |
+| TOX          | Toxicity | 4380 | 1096 |
+| SBP          | Surface-binding peptides | 160 | 48 |
+| KCR          | Lysine crotonylation | 13950 | 5978 |
+| KGY          | Lysine Glycation | 7146 | 400 |
+| STL          | Phosphorylation | 8616 | 2158 |
+
+### 2.2 Data Download
+Complete training and test sets for 16 downstream tasks are available at:  
+https://github.com/zhangzhangleilei/PepLLM/tree/main/data/task
