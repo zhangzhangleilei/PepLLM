@@ -54,5 +54,4 @@ PepLLM's pre-training was completed on Huawei Ascend 910B.The specific environme
   print(f'MindSpore version: {ms.__version__}')
   print(f'Ascend device initialized: {context.get_context(\"device_target\") == \"Ascend\"}')
   "
-
-
+### 3.2 Code
