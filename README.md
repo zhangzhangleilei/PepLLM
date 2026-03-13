@@ -55,3 +55,11 @@ PepLLM's pre-training was completed on Huawei Ascend 910B.The specific environme
   print(f'Ascend device initialized: {context.get_context(\"device_target\") == \"Ascend\"}')
   "
 ### 3.2 Code
+The pre-training code for PepLLM is available in the pretrain/ directory of this repository.The main training script is ms_run.py.
+https://github.com/zhangzhangleilei/PepLLM/tree/main/pretrain
+To start pre-training, follow these steps:
+Log in to the Huawei Ascend platform.
+Select Submit Training Job.
+Set the execution script to pretrain/ms_run.py.
+Configure the dataset, output directory, and resource parameters as required.
+Submit the job to start pre-training.
