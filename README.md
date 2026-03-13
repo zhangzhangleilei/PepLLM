@@ -33,7 +33,7 @@ Complete training and test sets for 16 downstream tasks are available at:
 ## 3. Pre-training
 ### 3.1 Environment
 PepLLM's pre-training was completed on Huawei Ascend 910B.The specific environment is as follows:
-- **Environment Installation**:
+**Environment Installation**:
   The complete Conda environment configuration file (optimized for Ascend 910B) is available at: https://github.com/zhangzhangleilei/PepLLM/blob/main/environment_ascend.yml  
   To set up the environment, run the following commands:
   ```bash
