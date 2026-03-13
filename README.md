@@ -54,6 +54,7 @@ PepLLM's pre-training was completed on Huawei Ascend 910B.The specific environme
   print(f'MindSpore version: {ms.__version__}')
   print(f'Ascend device initialized: {context.get_context(\"device_target\") == \"Ascend\"}')
   "
+
 ### 3.2 Code
 The pre-training code for PepLLM is available in the pretrain/ directory of this repository.The main training script is ms_run.py.
 https://github.com/zhangzhangleilei/PepLLM/tree/main/pretrain
