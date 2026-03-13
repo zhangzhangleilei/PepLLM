@@ -28,7 +28,7 @@ The training and independent test set sizes for 16 peptide downstream tasks are 
 
 ### 2.2 Data Download
 Complete training and test sets for 16 downstream tasks are available at:  
-https://github.com/zhangzhangleilei/PepLLM/tree/main/data/task
+[task](https://github.com/zhangzhangleilei/PepLLM/tree/main/data/task)
 
 ## 3. Pre-training
 ### 3.1 Environment
