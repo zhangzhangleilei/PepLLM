@@ -75,17 +75,17 @@ Taking AMP as an example, use the following command to complete fine-tuning:
 ```bash
 python fintune/fintune.py --folder_path ./fintune/SBP/ --index 13B --model_type CNN --bts 32 --lr 1e-04 --kfold 5 --epoch 100 --title _bts32_lr1e04_kf5_epoch100_in_channels_1_out_channels_32_kernel_size_3
  ```
-## Fine-tuning Parameter Explanations
+**Fine-tuning Parameter Explanations**
 | Parameter | Description | Default Value |
 |-----------|-------------|---------------|
-| `--folder_path` | Path to the folder containing train/test feature files | `./fintune/SBP/` |
-| `--index` | Feature name identifier (model representation version) | `13B` |
-| `--model_type` | Downstream model architecture | `CNN` (options: `ANN`, `CNN`, `TEXT-CNN`) |
-| `--bts` | Training batch size | `32` |
-| `--lr` | Learning rate for optimizer | `1e-04` |
-| `--kfold` | Number of folds for K-fold cross-validation | `5` |
-| `--epoch` | Total training epochs | `100` |
-| `--title` | Suffix for saving model and result files | `_bts32_lr1e04_kf5_epoch100_in_channels_1_out_channels_32_kernel_size_3` |
+| `folder_path` | Path to the folder containing train/test feature files | `./fintune/SBP/` |
+| `index` | Feature name identifier (model representation version) | `13B` |
+| `model_type` | Downstream model architecture | `CNN` (options: `ANN`, `CNN`, `TEXT-CNN`) |
+| `bts` | Training batch size | `32` |
+| `lr` | Learning rate for optimizer | `1e-04` |
+| `kfold` | Number of folds for K-fold cross-validation | `5` |
+| `epoch` | Total training epochs | `100` |
+| `title` | Suffix for saving model and result files | `_bts32_lr1e04_kf5_epoch100_in_channels_1_out_channels_32_kernel_size_3` |
 
 
 ## 5. Contact
