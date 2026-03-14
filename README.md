@@ -56,14 +56,16 @@ PepLLM's pre-training was completed on Huawei Ascend 910B.The specific environme
   "
  ```
 ### 3.2 Code
-The pre-training code for PepLLM is available in the pretrain/ directory of this repository.The main training script is ms_run.py.
-https://github.com/zhangzhangleilei/PepLLM/tree/main/pretrain
+The pre-training code for PepLLM is available in the [pretrain](https://github.com/zhangzhangleilei/PepLLM/tree/main/pretrain) directory of this repository.The main training script is ms_run.py.
+
 To start pre-training, follow these steps:
+ ```bash
 Log in to the Huawei Ascend platform.
 Select Submit Training Job.
 Set the execution script to pretrain/ms_run.py.
 Configure the dataset, output directory, and resource parameters as required.
 Submit the job to start pre-training.
+ ```
 
 ## 4. Fine-tuning
 We extract the output from the last layer of the model as the feature representation, and perform downstream fine-tuning based on the extracted representation.
@@ -71,5 +73,21 @@ We extract the output from the last layer of the model as the feature representa
 For example:
 Taking AMP as an example, use the following command to complete fine-tuning:
 ```bash
-python fintune/fintune.py
+python fintune/fintune.py --folder_path ./fintune/SBP/ --index 13B --model_type CNN --bts 32 --lr 1e-04 --kfold 5 --epoch 100 --title _bts32_lr1e04_kf5_epoch100_in_channels_1_out_channels_32_kernel_size_3
 
+## Fine-tuning Parameter Explanations
+| Parameter | Description | Default Value |
+|-----------|-------------|---------------|
+| `--folder_path` | Path to the folder containing train/test feature files | `./fintune/SBP/` |
+| `--index` | Feature name identifier (model representation version) | `13B` |
+| `--model_type` | Downstream model architecture | `CNN` (options: `ANN`, `CNN`, `TEXT-CNN`) |
+| `--bts` | Training batch size | `32` |
+| `--lr` | Learning rate for optimizer | `1e-04` |
+| `--kfold` | Number of folds for K-fold cross-validation | `5` |
+| `--epoch` | Total training epochs | `100` |
+| `--title` | Suffix for saving model and result files | `_bts32_lr1e04_kf5_epoch100_in_channels_1_out_channels_32_kernel_size_3` |
+ ```
+
+## 5. Contact
+If you have any questions, suggestions, or issues while using the project, please feel free to leave us a message or contact us via email.
+Email: zhangleilei0327@163.com
