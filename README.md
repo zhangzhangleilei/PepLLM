@@ -87,7 +87,10 @@ python fintune/fintune.py --folder_path ./fintune/SBP/ --index 13B --model_type 
 | `epoch` | Total training epochs | `100` |
 | `title` | Suffix for saving model and result files | `_bts32_lr1e04_kf5_epoch100_in_channels_1_out_channels_32_kernel_size_3` |
 
+**Fine-tuned Models**
+We provide the **best fine-tuned models** for 16 downstream tasks, which can be obtained from the [**`model/`**](https://github.com/zhangzhangleilei/PepLLM/tree/main/model) directory in this repository.
 
 ## 5. Contact
 If you have any questions, suggestions, or issues while using the project, please feel free to leave us a message or contact us via email.
+
 Email: zhangleilei0327@163.com
